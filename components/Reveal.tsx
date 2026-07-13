@@ -21,12 +21,16 @@ type RevealProps = {
  * Envoltorio de animación reutilizable: aparece desde abajo con un suave
  * fundido al entrar en el viewport. Respeta `prefers-reduced-motion`.
  *
- * Robustez (evita el fallo "todo borroso y no se puede hacer clic"): usa
- * `useInView` (detecta con fiabilidad los elementos ya visibles al montar) en
- * vez de `whileInView`, y escucha `pageshow`. Al volver de otra pestaña, el
- * navegador restaura la página desde el bfcache y `whileInView` NO se vuelve a
- * disparar, dejando las secciones atascadas en su estado inicial (opacidad 0 +
- * blur). Con `persisted` forzamos todo a visible para que nunca quede bloqueado.
+ * Solo anima OPACIDAD + DESPLAZAMIENTO (sin `filter: blur`). Safari (sobre todo
+ * iOS y versiones antiguas) tiene un fallo conocido animando `filter: blur()`:
+ * la opacidad y la posición se resuelven, pero el blur NO vuelve a 0, dejando
+ * las secciones VISIBLES PERO BORROSAS de forma permanente. Opacidad y
+ * transform son fiables en todos los navegadores.
+ *
+ * Además usa `useInView` (detecta con fiabilidad los elementos ya visibles al
+ * montar) y un guardián `pageshow`: al volver de otra pestaña el navegador
+ * restaura desde bfcache y la animación no se re-dispara; con `persisted`
+ * forzamos todo a visible para que nunca quede bloqueado.
  */
 const Reveal = forwardRef<HTMLDivElement, RevealProps>(function Reveal(
   { children, delay = 0, className },
@@ -55,12 +59,8 @@ const Reveal = forwardRef<HTMLDivElement, RevealProps>(function Reveal(
     }
   };
 
-  const hidden = reduceMotion
-    ? { opacity: 0 }
-    : { opacity: 0, y: 28, filter: "blur(6px)" };
-  const shown = reduceMotion
-    ? { opacity: 1 }
-    : { opacity: 1, y: 0, filter: "blur(0px)" };
+  const hidden = reduceMotion ? { opacity: 0 } : { opacity: 0, y: 28 };
+  const shown = reduceMotion ? { opacity: 1 } : { opacity: 1, y: 0 };
 
   return (
     <motion.div
