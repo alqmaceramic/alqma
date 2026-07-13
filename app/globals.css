@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Paleta por defecto (tema "original"). El tema activo la sobreescribe con
+     un style inline en <html> (ver app/layout.tsx + lib/themes.ts). Valores en
+     "R G B" para permitir opacidad (bg-charcoal/70, etc.). */
+  :root {
+    --c-ivory: 250 247 242;
+    --c-sand: 241 234 224;
+    --c-stone: 216 207 196;
+    --c-clay: 184 168 146;
+    --c-terracotta: 192 113 78;
+    --c-charcoal: 43 39 36;
+    --c-graphite: 107 99 91;
+  }
+
+  html {
+    /* Desplazamiento suave para la navegación por anclas (#secciones) */
+    scroll-behavior: smooth;
+    /* Compensa la altura del header fijo al saltar a una sección */
+    scroll-padding-top: 88px;
+  }
+
+  body {
+    @apply bg-ivory text-charcoal font-sans antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Grano fotográfico sutil sobre todo el sitio — da textura "papel/cerámica"
+     a los fondos planos sin ensuciar imágenes ni texto. */
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    pointer-events: none;
+    opacity: 0.028;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  ::selection {
+    @apply bg-terracotta/20 text-charcoal;
+  }
+}
+
+@layer components {
+  /* Contenedor central reutilizable */
+  .container-x {
+    @apply mx-auto w-full max-w-container px-6 md:px-10;
+  }
+
+  /* Etiqueta superior de sección (eyebrow) — con filete corto delante */
+  .eyebrow {
+    @apply inline-flex items-center gap-3 text-xs font-medium uppercase tracking-[0.22em] text-terracotta;
+  }
+  .eyebrow::before {
+    content: "";
+    @apply h-px w-6 bg-terracotta/70;
+  }
+
+  /* Botón primario */
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-charcoal px-7 py-3 text-sm font-medium text-ivory
+           transition-all duration-300 ease-apple hover:bg-terracotta hover:shadow-soft focus:outline-none
+           focus-visible:ring-2 focus-visible:ring-terracotta focus-visible:ring-offset-2 focus-visible:ring-offset-ivory
+           active:scale-[0.97];
+  }
+
+  /* Botón secundario */
+  .btn-ghost {
+    @apply inline-flex items-center justify-center rounded-full border border-stone bg-transparent px-7 py-3 text-sm
+           font-medium text-charcoal transition-all duration-300 ease-apple hover:border-charcoal hover:bg-charcoal/[0.03]
+           focus:outline-none focus-visible:ring-2 focus-visible:ring-charcoal focus-visible:ring-offset-2 focus-visible:ring-offset-ivory
+           active:scale-[0.97];
+  }
+
+  /* Título de sección grande estilo editorial — serif de contraste */
+  .section-title {
+    @apply font-display text-3xl font-medium tracking-tight text-charcoal sm:text-4xl md:text-5xl;
+  }
+}
+
+/* Marquee continuo para la franja de marcas (BrandShowcase) */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Anillo pulsante de los puntos "+" del visualizador (hotspots).
+   En CSS puro: escala y opacidad siempre sincronizadas, sin saltos al
+   reiniciar el ciclo. */
+@keyframes hotspot-ping {
+  0% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  75%,
+  100% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+
+/* Respeta la preferencia de reducir movimiento */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-\[marquee_40s_linear_infinite\] {
+    animation: none !important;
+  }
+  .animate-\[hotspot-ping_2\.4s_ease-out_infinite\] {
+    animation: none !important;
+  }
+}

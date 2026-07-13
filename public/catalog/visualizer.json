@@ -1,0 +1,8 @@
+{
+  "enabled": false,
+  "rooms": {
+    "bathroom": false,
+    "living": false,
+    "kitchen": false
+  }
+}

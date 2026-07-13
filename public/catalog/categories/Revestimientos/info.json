@@ -1,0 +1,9 @@
+{
+  "description": {
+    "en": "Walls with texture, colour and architectural depth.",
+    "es": "Paredes con textura, color y profundidad arquitectónica.",
+    "ar": "جدران بملمس ولون وعمق معماري."
+  },
+  "order": 2,
+  "active": true
+}

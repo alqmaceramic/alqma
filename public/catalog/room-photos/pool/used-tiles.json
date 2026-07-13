@@ -1,0 +1,23 @@
+{
+  "title": {
+    "en": "Tarifa Pool",
+    "es": "Pool · Tarifa",
+    "ar": "pool · Tarifa"
+  },
+  "description": {
+    "en": "This pool brings together Tarifa in large-format 120x120, for a warm, contemporary space. Durable porcelain surfaces, designed to last.",
+    "es": "Este pool combina Tarifa en gran formato 120x120, para un espacio cálido y contemporáneo. Superficies de porcelánico duraderas, pensadas para perdurar.",
+    "ar": "تجمع هذه المساحة بين Tarifa بمقاس كبير 120x120، لتقدّم أجواءً دافئة ومعاصرة. أسطح بورسلان متينة مصمّمة لتدوم."
+  },
+  "categories": [
+    "Exterior y terrazas",
+    "Pavimentos"
+  ],
+  "usedTiles": [
+    {
+      "brand": "Cerámica",
+      "product": "Tarifa",
+      "size": "120x120"
+    }
+  ]
+}

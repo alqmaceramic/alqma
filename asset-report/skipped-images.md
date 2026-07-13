@@ -1,0 +1,142 @@
+# Imágenes descubiertas no descargadas
+
+Revisa estas URLs y descarga/aprueba manualmente las que tengas derecho a usar.
+
+- [New Tiles] https://new-tiles.com/wp-content/uploads/2021/07/NEWTILES-02-1.svg
+  - Página: https://new-tiles.com/
+  - Motivo: ancho 300px < 800px
+- [New Tiles] https://new-tiles.com/wp-content/plugins/essential-grid/public/assets/images/300x200transparent.png
+  - Página: https://new-tiles.com/
+  - Motivo: ancho 300px < 800px
+- [New Tiles] https://new-tiles.com/wp-content/uploads/2025/11/1-logo-newbath_white.png
+  - Página: https://new-tiles.com/
+  - Motivo: excluido por palabra clave: logo
+- [GeoTiles] https://www.geotiles.com/wp-content/uploads/2024/12/geotiles_logo24_RGB_logo_geotiles_white.svg
+  - Página: https://www.geotiles.com/
+  - Motivo: excluido por palabra clave: logo
+- [GeoTiles] https://www.geotiles.com/wp-content/uploads/sb-instagram-feed-images/719623797_1049179314305557_8644033736869044384_nfull.webp
+  - Página: https://www.geotiles.com/
+  - Motivo: ancho 640px < 800px
+- [GeoTiles] https://www.geotiles.com/wp-content/uploads/sb-instagram-feed-images/717417512_18435795496190044_1891210787552923500_nfull.webp
+  - Página: https://www.geotiles.com/
+  - Motivo: ancho 640px < 800px
+- [GeoTiles] https://www.geotiles.com/wp-content/uploads/sb-instagram-feed-images/708294597_18434364835190044_7046688674925701_nfull.webp
+  - Página: https://www.geotiles.com/
+  - Motivo: ancho 640px < 800px
+- [GeoTiles] https://www.geotiles.com/wp-content/uploads/sb-instagram-feed-images/708049131_18434356963190044_3033821735629828646_nfull.webp
+  - Página: https://www.geotiles.com/
+  - Motivo: ancho 640px < 800px
+- [GeoTiles] https://www.geotiles.com/wp-content/uploads/sb-instagram-feed-images/706457180_18434024179190044_6075082427853194466_nfull.webp
+  - Página: https://www.geotiles.com/
+  - Motivo: ancho 640px < 800px
+- [GeoTiles] https://www.geotiles.com/wp-content/uploads/sb-instagram-feed-images/706090545_18433843942190044_6403445295592791435_nfull.webp
+  - Página: https://www.geotiles.com/
+  - Motivo: ancho 640px < 800px
+- [GeoTiles] https://www.geotiles.com/wp-content/uploads/sb-instagram-feed-images/703069457_18433370545190044_6993959134206213768_nfull.webp
+  - Página: https://www.geotiles.com/
+  - Motivo: ancho 640px < 800px
+- [GeoTiles] https://www.geotiles.com/wp-content/uploads/sb-instagram-feed-images/702325552_18432870328190044_3147014993224673260_nfull.webp
+  - Página: https://www.geotiles.com/
+  - Motivo: ancho 640px < 800px
+- [Ecoceramic] https://www.ecoceramic.es/wp-content/uploads/2025/06/LinkedIn-1.svg
+  - Página: https://www.ecoceramic.es/
+  - Motivo: ancho 20px < 800px
+- [Ecoceramic] https://www.ecoceramic.es/wp-content/uploads/2025/06/Instagram.svg
+  - Página: https://www.ecoceramic.es/
+  - Motivo: ancho 18px < 800px
+- [Ecoceramic] https://www.ecoceramic.es/wp-content/uploads/2025/06/Facebook.svg
+  - Página: https://www.ecoceramic.es/
+  - Motivo: ancho 10px < 800px
+- [Ecoceramic] https://www.ecoceramic.es/wp-content/uploads/2025/06/YouTube.svg
+  - Página: https://www.ecoceramic.es/
+  - Motivo: ancho 25px < 800px
+- [Ecoceramic] https://www.ecoceramic.es/wp-content/uploads/2025/06/TikTok.svg
+  - Página: https://www.ecoceramic.es/
+  - Motivo: ancho 18px < 800px
+- [Ecoceramic] https://www.ecoceramic.es/wp-content/uploads/2025/06/X-logo-1.svg
+  - Página: https://www.ecoceramic.es/
+  - Motivo: excluido por palabra clave: logo
+- [Ecoceramic] https://www.ecoceramic.es/wp-content/uploads/2025/06/Pinterest.svg
+  - Página: https://www.ecoceramic.es/
+  - Motivo: ancho 17px < 800px
+- [KTL Cerámica] https://ktlceramica.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/es.png
+  - Página: https://ktlceramica.com/
+  - Motivo: excluido por palabra clave: flag
+- [KTL Cerámica] https://ktlceramica.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.png
+  - Página: https://ktlceramica.com/
+  - Motivo: excluido por palabra clave: flag
+- [KTL Cerámica] https://ktlceramica.com/wp-content/themes/keratile/img/search-icon.png
+  - Página: https://ktlceramica.com/productos/
+  - Motivo: excluido por palabra clave: icon
+- [Coycama] https://coycama.com/wp-content/uploads/Inicio/Logos/coycama_logo_b_small.png
+  - Página: https://coycama.com/
+  - Motivo: excluido por palabra clave: logo
+- [Coycama] https://coycama.com/wp-content/uploads/catalogo_coycama_25-1024x768.png
+  - Página: https://coycama.com/
+  - Motivo: excluido por palabra clave: logo
+- [Coycama] https://coycama.com/wp-content/uploads/portada-esg-300x180.jpg
+  - Página: https://coycama.com/
+  - Motivo: ancho 300px < 800px
+- [Coycama] https://coycama.com/wp-content/uploads/Coycama-39-300x200.jpg
+  - Página: https://coycama.com/
+  - Motivo: ancho 300px < 800px
+- [Coycama] https://coycama.com/wp-content/uploads/571309909_1425178456276458_1172336527657360360_n-300x200.jpg
+  - Página: https://coycama.com/
+  - Motivo: ancho 300px < 800px
+- [Coycama] https://coycama.com/wp-content/uploads/Landes_120_NV_TN_DC-300x300.jpg
+  - Página: https://coycama.com/
+  - Motivo: ancho 300px < 800px
+- [Coycama] https://coycama.com/wp-content/uploads/portada-esg-150x150.jpg
+  - Página: https://coycama.com/
+  - Motivo: ancho 150px < 800px
+- [Coycama] https://coycama.com/wp-content/uploads/Coycama-39-150x150.jpg
+  - Página: https://coycama.com/
+  - Motivo: ancho 150px < 800px
+- [Coycama] https://coycama.com/wp-content/uploads/571309909_1425178456276458_1172336527657360360_n-150x150.jpg
+  - Página: https://coycama.com/
+  - Motivo: ancho 150px < 800px
+- [Coycama] https://s.w.org/images/core/emoji/17.0.2/svg/2764.svg
+  - Página: https://coycama.com/
+  - Motivo: ancho 150px < 800px
+- [Coycama] https://coycama.com/wp-content/uploads/logo-coycama-2020-300x83.png
+  - Página: https://coycama.com/
+  - Motivo: excluido por palabra clave: logo
+- [Coycama] https://coycama.com/wp-content/uploads/landes-modular.png
+  - Página: https://coycama.com/muebles-de-bano/
+  - Motivo: ancho 644px < 800px
+- [Schmidt] https://axeptio.imgix.net/2020/10/cookies_Plan%20de%20travail%201.png?auto=format&fit=crop&w=50&h=auto&dpr=1
+  - Página: https://intl.home-design.schmidt/en
+  - Motivo: excluido por palabra clave: cookie
+- [Schmidt] https://media.home-design.schmidt/-/media/bynder/schmidt/2021/12/07/10/08/sch-catalogue-unique-2022-uk-de/medium-sch-catalogue-unique-2023-uk.ashx?la=en-gb&rev=6ce7fd4ec2784efaa7e6c82a0ed819cc&hash=7E12DE6F76656BEE5D5D7594E50405C4
+  - Página: https://intl.home-design.schmidt/en/your-schmidt-catalogues
+  - Motivo: ancho 564px < 800px
+- [Gaboli Luigi] https://gl-gaboliluigi.it/wp-content/uploads/2022/11/gaboli-logo.svg
+  - Página: https://gl-gaboliluigi.it/
+  - Motivo: excluido por palabra clave: logo
+- [Gaboli Luigi] https://gl-gaboliluigi.it/wp-content/uploads/2024/10/02-BAGNO-compressed-300x414.jpg
+  - Página: https://gl-gaboliluigi.it/categoria-prodotto/bagno/
+  - Motivo: ancho 300px < 800px
+- [Gaboli Luigi] https://gl-gaboliluigi.it/wp-content/uploads/2024/10/02-Classic-300x414.jpg
+  - Página: https://gl-gaboliluigi.it/categoria-prodotto/bagno/
+  - Motivo: ancho 300px < 800px
+- [Gaboli Luigi] https://gl-gaboliluigi.it/wp-content/uploads/2024/10/03-Contract-300x415.jpg
+  - Página: https://gl-gaboliluigi.it/categoria-prodotto/bagno/
+  - Motivo: ancho 300px < 800px
+- [Gaboli Luigi] https://gl-gaboliluigi.it/wp-content/uploads/2023/05/ecowater-1.jpg
+  - Página: https://gl-gaboliluigi.it/ambiente/
+  - Motivo: ancho 711px < 800px
+- [Gaboli Luigi] https://gl-gaboliluigi.it/wp-content/uploads/2023/05/ekoskimp.jpg
+  - Página: https://gl-gaboliluigi.it/ambiente/
+  - Motivo: ancho 749px < 800px
+- [Gaboli Luigi] https://gl-gaboliluigi.it/wp-content/uploads/2024/10/01-CATALOGO-COMPLETO-SP.jpg
+  - Página: https://gl-gaboliluigi.it/cataloghi/
+  - Motivo: excluido por palabra clave: logo
+- [Gaboli Luigi] https://gl-gaboliluigi.it/wp-content/uploads/2024/10/02-BAGNO-compressed.jpg
+  - Página: https://gl-gaboliluigi.it/cataloghi/
+  - Motivo: ancho 609px < 800px
+- [Gaboli Luigi] https://gl-gaboliluigi.it/wp-content/uploads/2024/10/02-Classic.jpg
+  - Página: https://gl-gaboliluigi.it/cataloghi/
+  - Motivo: ancho 609px < 800px
+- [Gaboli Luigi] https://gl-gaboliluigi.it/wp-content/uploads/2024/10/03-Contract.jpg
+  - Página: https://gl-gaboliluigi.it/cataloghi/
+  - Motivo: ancho 608px < 800px

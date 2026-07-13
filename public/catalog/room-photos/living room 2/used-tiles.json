@@ -1,0 +1,23 @@
+{
+  "title": {
+    "en": "Sable Living Room",
+    "es": "Salón · Sable",
+    "ar": "غرفة المعيشة · Sable"
+  },
+  "description": {
+    "en": "This living room brings together Sable in large-format 60x120, for a warm, contemporary space. Durable porcelain surfaces, designed to last.",
+    "es": "Este salón combina Sable en gran formato 60x120, para un espacio cálido y contemporáneo. Superficies de porcelánico duraderas, pensadas para perdurar.",
+    "ar": "تجمع هذه المساحة بين Sable بمقاس كبير 60x120، لتقدّم أجواءً دافئة ومعاصرة. أسطح بورسلان متينة مصمّمة لتدوم."
+  },
+  "categories": [
+    "Revestimientos",
+    "Pavimentos"
+  ],
+  "usedTiles": [
+    {
+      "brand": "Cerámica",
+      "product": "Sable",
+      "size": "60x120"
+    }
+  ]
+}

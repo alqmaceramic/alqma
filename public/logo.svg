@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Elhadiri Ceramic">
+  <circle cx="60" cy="60" r="59" fill="#ffffff"/>
+  <circle cx="60" cy="60" r="56.5" fill="none" stroke="#111111" stroke-width="2"/>
+  <g
+    fill="#111111"
+    stroke="#ffffff"
+    stroke-width="2.4"
+    stroke-linejoin="round"
+    stroke-linecap="round"
+  >
+    <!-- neck + breast (facing left) -->
+    <path d="M57 88
+             C 42 78, 39 56, 50 44
+             C 56 38, 55 31, 48 31
+             C 57 26, 67 32, 64 42
+             C 61 53, 53 58, 55 71
+             C 56 79, 60 85, 65 89 Z"/>
+    <!-- wing feathers fanning right (separated by white) -->
+    <path d="M62 90 C 67 66, 81 50, 96 46 C 90 63, 87 79, 76 91 Z"/>
+    <path d="M57 91 C 60 71, 71 57, 86 51 C 82 67, 77 81, 67 92 Z"/>
+    <path d="M53 91 C 55 76, 63 65, 76 60 C 73 72, 69 83, 60 92 Z"/>
+  </g>
+  <!-- beak, on top -->
+  <path d="M49 33 l-7.5 2.6 7.5 2 -1 -4.6 z" fill="#111111" />
+</svg>

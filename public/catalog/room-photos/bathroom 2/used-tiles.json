@@ -1,0 +1,39 @@
+{
+  "title": {
+    "en": "Luminous bathroom, dressed in Cuarzo",
+    "es": "Baño en Cuarzo",
+    "ar": "الحمّام بلمسة Cuarzo"
+  },
+  "description": {
+    "en": "Cuarzo, in a soft natural palette in 60x120 — that's what gives this bathroom its character. Large-format 60x120 pieces mean fewer joints and a more continuous surface. Surfaces that shrug off moisture and keep their finish for years.",
+    "es": "En el baño, todo gira en torno a los tonos cálidos y minerales de Cuarzo en 60x120. El gran formato 60x120 reduce las juntas y hace la superficie más continua. Resistente al agua y fácil de cuidar, pensado para el día a día.",
+    "ar": "تستمد هذه المساحة شخصيتها من Cuarzo بلوحته الطبيعية الناعمة بمقاس 60x120. القطع الكبيرة 60x120 تقلّل الفواصل وتمنح سطحًا أكثر اتصالًا. مقاوم للماء وسهل العناية، مصمّم للاستخدام اليومي."
+  },
+  "categories": [
+    "Baños"
+  ],
+  "imageSettings": {
+    "byronbay-taupe-60x120-04.png": {
+      "x": 50,
+      "y": 21,
+      "zoom": 1
+    },
+    "valdivia2blanco4.png": {
+      "x": 63,
+      "y": 51,
+      "zoom": 1.35
+    },
+    "byronbay-taupe-2-60x120.png": {
+      "x": 50,
+      "y": 50,
+      "zoom": 1.2
+    }
+  },
+  "usedTiles": [
+    {
+      "brand": "Cerámica",
+      "product": "Cuarzo",
+      "size": "60x120"
+    }
+  ]
+}

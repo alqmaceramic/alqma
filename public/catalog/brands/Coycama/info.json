@@ -1,0 +1,14 @@
+{
+  "category": {
+    "es": "Muebles de baño",
+    "en": "Bathroom furniture",
+    "ar": "أثاث الحمّام"
+  },
+  "description": {
+    "es": "Mobiliario de baño, lavabos, espejos y armarios con un enfoque funcional y de diseño cuidado.",
+    "en": "Bathroom furniture, washbasins, mirrors and cabinets with a functional, carefully designed approach.",
+    "ar": "أثاث حمّام ومغاسل ومرايا وخزائن بنهج عملي وتصميم متقن."
+  },
+  "status": "active",
+  "order": 5
+}

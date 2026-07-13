@@ -1,0 +1,28 @@
+{
+  "types": {
+    "Grifería": {
+      "active": true
+    }
+  },
+  "finishes": [],
+  "filterRows": {
+    "catalogue": {
+      "type": {
+        "active": true,
+        "order": 1
+      },
+      "collection": {
+        "active": true,
+        "order": 2
+      },
+      "finish": {
+        "active": false,
+        "order": 3
+      },
+      "size": {
+        "active": true,
+        "order": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "title": {
+    "en": "Bathroom in Greige",
+    "es": "Baño en Greige",
+    "ar": "الحمّام بطابع Greige"
+  },
+  "description": {
+    "en": "This bathroom brings together Greige and Lino in large-format 60x120, for a serene, contemporary space. Hard-wearing finishes that balance beauty and function.",
+    "es": "Este baño combina Greige y Lino en gran formato 60x120, para un espacio sereno y contemporáneo. Acabados resistentes que equilibran belleza y función.",
+    "ar": "تجمع هذه المساحة بين Greige و Lino بمقاس كبير 60x120، لتقدّم أجواءً هادئة ومعاصرة. تشطيبات عملية تجمع بين الجمال والمتانة."
+  },
+  "categories": [
+    "Baños"
+  ],
+  "imageSettings": {
+    "concrete-deseret-t-60x120.png": {
+      "x": 72,
+      "y": 28,
+      "zoom": 1.5
+    }
+  },
+  "usedTiles": [
+    {
+      "brand": "Cerámica",
+      "product": "Greige",
+      "size": "60x120"
+    },
+    {
+      "brand": "Cerámica",
+      "product": "Lino",
+      "size": "60x120"
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "es": {
+    "nav": [
+      {
+        "label": "Nosotros",
+        "href": "#nosotros"
+      },
+      {
+        "label": "Qué hacemos",
+        "href": "#que-hacemos"
+      },
+      {
+        "label": "Marcas",
+        "href": "#marcas"
+      },
+      {
+        "label": "Elhadiri",
+        "href": "#elhadiri"
+      },
+      {
+        "label": "Contacto",
+        "href": "#contacto"
+      }
+    ],
+    "hero": {
+      "eyebrow": "New Alqma Ceramic · Importación y distribución",
+      "titleA": "Cerámica española,",
+      "titleB": "en la cumbre.",
+      "subtitle": "New Alqma Ceramic importa y distribuye marcas españolas premium de cerámica, porcelánico y baño en toda Libia — y las acerca a cada hogar a través de nuestra casa comercial, Elhadiri Ceramic.",
+      "ctaPrimary": "Contactar",
+      "ctaSecondary": "Visitar Elhadiri Ceramic",
+      "scroll": "Desliza",
+      "location": "Trípoli · Libia"
+    },
+    "about": {
+      "eyebrow": "Quiénes somos",
+      "title": "La empresa detrás de la cerámica",
+      "body1": "New Alqma Ceramic es la empresa matriz de un proyecto sencillo de enunciar y exigente de cumplir: llevar la mejor cerámica española a Libia sin intermediarios innecesarios. Seleccionamos colecciones directamente en los principales clústeres cerámicos de España y las importamos con criterio: diseño, durabilidad y honestidad en el material.",
+      "body2": "Distribuimos a nivel nacional y atendemos al público a través de Elhadiri Ceramic, nuestro espacio comercial en Trípoli, donde cada colección puede verse, tocarse y proyectarse en ambientes reales.",
+      "stats": [
+        {
+          "value": "",
+          "label": "Marcas europeas"
+        },
+        {
+          "value": "100%",
+          "label": "Importación directa de España"
+        },
+        {
+          "value": "1",
+          "label": "Showroom en Trípoli"
+        }
+      ],
+      "imageAlt": "Ambiente con cerámica del catálogo de New Alqma"
+    },
+    "pillars": {
+      "eyebrow": "Qué hacemos",
+      "title": "De la fábrica española al hogar libio",
+      "subtitle": "Una cadena corta y cuidada: seleccionar, importar, distribuir y acompañar cada proyecto.",
+      "items": [
+        {
+          "title": "Importación directa",
+          "body": "Trabajamos directamente con fabricantes españoles — Castellón y su entorno — eligiendo colección a colección por calidad, diseño y comportamiento técnico."
+        },
+        {
+          "title": "Distribución nacional",
+          "body": "Llevamos el material a showrooms, obras y promociones en toda Libia, con logística propia y stock estable de las líneas principales."
+        },
+        {
+          "title": "Venta al público",
+          "body": "A través de Elhadiri Ceramic, nuestra división comercial en Trípoli: catálogo completo, ambientes reales y asesoramiento de principio a fin."
+        },
+        {
+          "title": "Proyectos y obra",
+          "body": "Suministro y orientación técnica para arquitectos, contratistas y promotores: formatos, acabados, cantidades y plazos."
+        }
+      ]
+    },
+    "brands": {
+      "eyebrow": "Nuestro porfolio",
+      "title": "Marcas que traemos a Libia",
+      "subtitle": "Fabricantes españoles y europeos seleccionados por su diseño, calidad y fiabilidad."
+    },
+    "retail": {
+      "eyebrow": "División comercial",
+      "title": "Elhadiri Ceramic",
+      "body": "Nuestra casa de cara al público en Trípoli. Todo el catálogo de New Alqma — cerámica, porcelánico, baños y grifería — con galería de ambientes, vistas 3D y atención personal.",
+      "cta": "Explorar el catálogo",
+      "badge": "elhadiriceramic.com",
+      "imageAlt": "Baño realizado con cerámica distribuida por New Alqma"
+    },
+    "contact": {
+      "eyebrow": "Contacto",
+      "title": "Hablemos de cerámica.",
+      "subtitle": "Distribuidores, profesionales y particulares: escríbenos o visítanos en Trípoli.",
+      "addressLabel": "Dirección",
+      "phoneLabel": "Teléfono",
+      "whatsappLabel": "WhatsApp",
+      "hoursLabel": "Horario",
+      "hoursValue": "Sáb–Jue · 9:00–21:00 (viernes cerrado)",
+      "whatsappCta": "Escribir por WhatsApp",
+      "mapsCta": "Abrir en Google Maps",
+      "emailLabel": "Email"
+    },
+    "footer": {
+      "tagline": "Cerámica española premium, importada y distribuida en Libia.",
+      "note": "Elhadiri Ceramic es la división comercial de New Alqma Ceramic.",
+      "rights": "Todos los derechos reservados."
+    }
+  },
+  "en": {
+    "nav": [
+      {
+        "label": "About",
+        "href": "#nosotros"
+      },
+      {
+        "label": "What we do",
+        "href": "#que-hacemos"
+      },
+      {
+        "label": "Brands",
+        "href": "#marcas"
+      },
+      {
+        "label": "Elhadiri",
+        "href": "#elhadiri"
+      },
+      {
+        "label": "Contact",
+        "href": "#contacto"
+      }
+    ],
+    "hero": {
+      "eyebrow": "New Alqma Ceramic · Import & distribution",
+      "titleA": "Spanish ceramic,",
+      "titleB": "at the summit.",
+      "subtitle": "New Alqma Ceramic imports and distributes premium Spanish ceramic, porcelain and bath brands across Libya — and brings them into every home through our retail house, Elhadiri Ceramic.",
+      "ctaPrimary": "Get in touch",
+      "ctaSecondary": "Visit Elhadiri Ceramic",
+      "scroll": "Scroll",
+      "location": "Tripoli · Libya"
+    },
+    "about": {
+      "eyebrow": "Who we are",
+      "title": "The company behind the ceramic",
+      "body1": "New Alqma Ceramic is the parent company of a project that is simple to state and demanding to deliver: bringing Spain's finest ceramic to Libya without unnecessary middlemen. We select collections directly in Spain's leading ceramic clusters and import them with intent — design, durability and honest material.",
+      "body2": "We distribute nationwide and serve the public through Elhadiri Ceramic, our retail space in Tripoli, where every collection can be seen, touched and imagined in real rooms.",
+      "stats": [
+        {
+          "value": "",
+          "label": "European brands"
+        },
+        {
+          "value": "100%",
+          "label": "Imported direct from Spain"
+        },
+        {
+          "value": "1",
+          "label": "Showroom in Tripoli"
+        }
+      ],
+      "imageAlt": "Interior finished with ceramic from the New Alqma catalogue"
+    },
+    "pillars": {
+      "eyebrow": "What we do",
+      "title": "From Spanish factories to Libyan homes",
+      "subtitle": "A short, carefully managed chain: select, import, distribute and support every project.",
+      "items": [
+        {
+          "title": "Direct import",
+          "body": "We work directly with Spanish manufacturers — Castellón and beyond — choosing collection by collection for quality, design and technical performance."
+        },
+        {
+          "title": "Nationwide distribution",
+          "body": "We move material to showrooms, construction sites and developments across Libya, with our own logistics and steady stock of the core lines."
+        },
+        {
+          "title": "Retail",
+          "body": "Through Elhadiri Ceramic, our retail division in Tripoli: the full catalogue, real room settings and personal guidance from start to finish."
+        },
+        {
+          "title": "Projects & construction",
+          "body": "Supply and technical guidance for architects, contractors and developers: formats, finishes, quantities and lead times."
+        }
+      ]
+    },
+    "brands": {
+      "eyebrow": "Our portfolio",
+      "title": "Brands we bring to Libya",
+      "subtitle": "Spanish and European manufacturers selected for design, quality and reliability."
+    },
+    "retail": {
+      "eyebrow": "Retail division",
+      "title": "Elhadiri Ceramic",
+      "body": "Our public-facing house in Tripoli. The entire New Alqma catalogue — ceramic, porcelain, bathrooms and fixtures — with a room gallery, 3D views and personal service.",
+      "cta": "Explore the catalogue",
+      "badge": "elhadiriceramic.com",
+      "imageAlt": "Bathroom finished with ceramic distributed by New Alqma"
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "Let's talk ceramic.",
+      "subtitle": "Distributors, professionals and homeowners: write to us or visit us in Tripoli.",
+      "addressLabel": "Address",
+      "phoneLabel": "Phone",
+      "whatsappLabel": "WhatsApp",
+      "hoursLabel": "Hours",
+      "hoursValue": "Sat–Thu · 9:00–21:00 (closed Friday)",
+      "whatsappCta": "Chat on WhatsApp",
+      "mapsCta": "Open in Google Maps",
+      "emailLabel": "Email"
+    },
+    "footer": {
+      "tagline": "Premium Spanish ceramic, imported & distributed in Libya.",
+      "note": "Elhadiri Ceramic is the retail division of New Alqma Ceramic.",
+      "rights": "All rights reserved."
+    }
+  },
+  "ar": {
+    "nav": [
+      {
+        "label": "من نحن",
+        "href": "#nosotros"
+      },
+      {
+        "label": "ماذا نفعل",
+        "href": "#que-hacemos"
+      },
+      {
+        "label": "العلامات",
+        "href": "#marcas"
+      },
+      {
+        "label": "الحضيري",
+        "href": "#elhadiri"
+      },
+      {
+        "label": "تواصل معنا",
+        "href": "#contacto"
+      }
+    ],
+    "hero": {
+      "eyebrow": "القمة الجديدة للسيراميك · استيراد وتوزيع",
+      "titleA": "سيراميك إسباني،",
+      "titleB": "في القمّة.",
+      "subtitle": "«القمة الجديدة للسيراميك» تستورد وتوزّع أرقى العلامات الإسبانية للسيراميك والبورسلان وتجهيزات الحمّام في كل ليبيا — وتوصلها إلى كل بيت عبر معرضنا التجاري «الحضيري للسيراميك».",
+      "ctaPrimary": "تواصل معنا",
+      "ctaSecondary": "زيارة الحضيري للسيراميك",
+      "scroll": "مرّر",
+      "location": "طرابلس · ليبيا"
+    },
+    "about": {
+      "eyebrow": "من نحن",
+      "title": "الشركة التي خلف السيراميك",
+      "body1": "«القمة الجديدة للسيراميك» هي الشركة الأم لمشروع بسيط في وصفه ودقيق في تنفيذه: جلب أفضل السيراميك الإسباني إلى ليبيا دون وسطاء لا داعي لهم. نختار التشكيلات مباشرة من أهم مراكز صناعة السيراميك في إسبانيا ونستوردها بمعايير واضحة: التصميم، والمتانة، وصدق الخامة.",
+      "body2": "نوزّع على مستوى ليبيا كلها، ونخدم الزبائن عبر «الحضيري للسيراميك»، معرضنا في طرابلس، حيث يمكن رؤية كل تشكيلة ولمسها وتخيّلها في فضاءات حقيقية.",
+      "stats": [
+        {
+          "value": "",
+          "label": "علامة أوروبية"
+        },
+        {
+          "value": "100%",
+          "label": "استيراد مباشر من إسبانيا"
+        },
+        {
+          "value": "1",
+          "label": "معرض في طرابلس"
+        }
+      ],
+      "imageAlt": "فضاء داخلي مكسوّ بسيراميك من كتالوج القمة الجديدة"
+    },
+    "pillars": {
+      "eyebrow": "ماذا نفعل",
+      "title": "من المصانع الإسبانية إلى البيوت الليبية",
+      "subtitle": "سلسلة قصيرة ومدروسة: نختار، نستورد، نوزّع، ونرافق كل مشروع.",
+      "items": [
+        {
+          "title": "استيراد مباشر",
+          "body": "نتعامل مباشرة مع المصانع الإسبانية — كاستيون وما حولها — ونختار كل تشكيلة على حدة وفق الجودة والتصميم والأداء التقني."
+        },
+        {
+          "title": "توزيع على مستوى ليبيا",
+          "body": "نوصل المواد إلى المعارض والمشاريع والمواقع في كل ليبيا، بلوجستيات خاصة ومخزون ثابت من الخطوط الأساسية."
+        },
+        {
+          "title": "البيع للجمهور",
+          "body": "عبر «الحضيري للسيراميك»، ذراعنا التجارية في طرابلس: الكتالوج الكامل، وأجواء حقيقية، ومرافقة شخصية من البداية إلى النهاية."
+        },
+        {
+          "title": "المشاريع والمقاولات",
+          "body": "توريد وإرشاد تقني للمهندسين المعماريين والمقاولين والمطوّرين: المقاسات، والتشطيبات، والكميات، والآجال."
+        }
+      ]
+    },
+    "brands": {
+      "eyebrow": "محفظتنا",
+      "title": "علامات نجلبها إلى ليبيا",
+      "subtitle": "مصانع إسبانية وأوروبية مختارة بعناية وفق التصميم والجودة والموثوقية."
+    },
+    "retail": {
+      "eyebrow": "الذراع التجارية",
+      "title": "الحضيري للسيراميك",
+      "body": "واجهتنا أمام الجمهور في طرابلس. كل كتالوج «القمة الجديدة» — سيراميك وبورسلان وحمّامات وخلاطات — مع معرض أجواء، وعروض ثلاثية الأبعاد، وخدمة شخصية.",
+      "cta": "استكشف الكتالوج",
+      "badge": "elhadiriceramic.com",
+      "imageAlt": "حمّام منجز بسيراميك توزّعه القمة الجديدة"
+    },
+    "contact": {
+      "eyebrow": "تواصل معنا",
+      "title": "لنتحدث عن السيراميك.",
+      "subtitle": "موزّعون ومهنيون وأصحاب بيوت: راسلونا أو زورونا في طرابلس.",
+      "addressLabel": "العنوان",
+      "phoneLabel": "الهاتف",
+      "whatsappLabel": "واتساب",
+      "hoursLabel": "مواعيد العمل",
+      "hoursValue": "السبت–الخميس · 9:00–21:00 (الجمعة مغلق)",
+      "whatsappCta": "راسلنا على واتساب",
+      "mapsCta": "افتح في خرائط جوجل",
+      "emailLabel": "البريد الإلكتروني"
+    },
+    "footer": {
+      "tagline": "سيراميك إسباني فاخر، مستورَد وموزَّع في ليبيا.",
+      "note": "«الحضيري للسيراميك» هي الذراع التجارية لشركة «القمة الجديدة للسيراميك».",
+      "rights": "جميع الحقوق محفوظة."
+    }
+  }
+}

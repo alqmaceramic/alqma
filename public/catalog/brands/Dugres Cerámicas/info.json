@@ -1,0 +1,14 @@
+{
+  "category": {
+    "es": "Pendiente de confirmar",
+    "en": "Pending confirmation",
+    "ar": "قيد التأكيد"
+  },
+  "description": {
+    "es": "Posible confusión con «Dual Gres» (https://dualgres.com/). Confirma la marca y web correctas antes de descargar.",
+    "en": "Possible confusion with 'Dual Gres' (https://dualgres.com/). Confirm the correct brand and website before downloading.",
+    "ar": "احتمال خلط مع «Dual Gres» (https://dualgres.com/). أكّد العلامة والموقع الصحيحين قبل التنزيل."
+  },
+  "status": "pending",
+  "order": 9
+}

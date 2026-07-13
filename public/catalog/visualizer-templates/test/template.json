@@ -1,0 +1,17 @@
+{
+  "title": {
+    "en": "test"
+  },
+  "active": true,
+  "order": 999,
+  "cutout": {
+    "floorLine": 65.3,
+    "floorTilt": 85,
+    "floorScale": 1.45,
+    "wallScale": 1.6,
+    "floorLandscape": true,
+    "wallLandscape": true,
+    "hasFloor": true,
+    "hasWall": true
+  }
+}

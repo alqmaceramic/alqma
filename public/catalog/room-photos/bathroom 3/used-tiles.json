@@ -1,0 +1,23 @@
+{
+  "title": {
+    "en": "Alba Bathroom",
+    "es": "Baño vestido de Alba",
+    "ar": "الحمّام بطابع Alba"
+  },
+  "description": {
+    "en": "A bathroom where the spotlight falls on the quiet neutral tone of Alba in 60x120. The generous 60x120 format stretches the space with almost seamless lines. Water-resistant and easy to care for, made for daily routines.",
+    "es": "Un baño donde el protagonismo es de los tonos cálidos y minerales de Alba en 60x120. El gran formato 60x120 reduce las juntas y hace la superficie más continua. Resistente al agua y fácil de cuidar, pensado para el día a día.",
+    "ar": "تستمد هذه المساحة شخصيتها من Alba بلوحته الطبيعية الناعمة بمقاس 60x120. القطع الكبيرة 60x120 تقلّل الفواصل وتمنح سطحًا أكثر اتصالًا. مقاوم للماء وسهل العناية، مصمّم للاستخدام اليومي."
+  },
+  "categories": [
+    "Baños",
+    "Revestimientos"
+  ],
+  "usedTiles": [
+    {
+      "brand": "Cerámica",
+      "product": "Alba",
+      "size": "60x120"
+    }
+  ]
+}

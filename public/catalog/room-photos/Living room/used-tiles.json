@@ -1,0 +1,22 @@
+{
+  "title": {
+    "en": "Lino Living Room",
+    "es": "Salón · Lino",
+    "ar": "غرفة المعيشة · Lino"
+  },
+  "description": {
+    "en": "This living room brings together Lino in large-format 60x120, for a warm, contemporary space. Durable porcelain surfaces, designed to last.",
+    "es": "Este salón combina Lino en gran formato 60x120, para un espacio cálido y contemporáneo. Superficies de porcelánico duraderas, pensadas para perdurar.",
+    "ar": "تجمع هذه المساحة بين Lino بمقاس كبير 60x120، لتقدّم أجواءً دافئة ومعاصرة. أسطح بورسلان متينة مصمّمة لتدوم."
+  },
+  "categories": [
+    "Pavimentos"
+  ],
+  "usedTiles": [
+    {
+      "brand": "Cerámica",
+      "product": "Lino",
+      "size": "60x120"
+    }
+  ]
+}

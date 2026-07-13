@@ -1,0 +1,20 @@
+{
+  "title": {
+    "en": "Toscana Living Room",
+    "es": "Salón · Toscana",
+    "ar": "غرفة المعيشة · Toscana"
+  },
+  "description": {
+    "en": "This living room brings together Toscana in large-format 120x120, for a warm, contemporary space. Durable porcelain surfaces, designed to last.",
+    "es": "Este salón combina Toscana en gran formato 120x120, para un espacio cálido y contemporáneo. Superficies de porcelánico duraderas, pensadas para perdurar.",
+    "ar": "تجمع هذه المساحة بين Toscana بمقاس كبير 120x120، لتقدّم أجواءً دافئة ومعاصرة. أسطح بورسلان متينة مصمّمة لتدوم."
+  },
+  "categories": [],
+  "usedTiles": [
+    {
+      "brand": "Cerámica",
+      "product": "Toscana",
+      "size": "120x120"
+    }
+  ]
+}

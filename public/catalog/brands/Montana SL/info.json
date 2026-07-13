@@ -1,0 +1,14 @@
+{
+  "category": {
+    "es": "Pendiente de confirmar",
+    "en": "Pending confirmation",
+    "ar": "قيد التأكيد"
+  },
+  "description": {
+    "es": "Marca colaboradora pendiente de verificación. Añade la web oficial para activar su catálogo.",
+    "en": "Partner brand pending verification. Add the official website to activate its catalogue.",
+    "ar": "علامة شريكة قيد التحقق. أضف الموقع الرسمي لتفعيل كتالوجها."
+  },
+  "status": "pending",
+  "order": 8
+}

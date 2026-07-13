@@ -1,0 +1,22 @@
+{
+  "title": {
+    "en": "The Arena bathroom",
+    "es": "Baño vestido de Arena",
+    "ar": "الحمّام بطابع Arena"
+  },
+  "description": {
+    "en": "This bathroom is built around the warm, mineral tones of Arena in 60x120. The generous 60x120 format stretches the space with almost seamless lines. Water-resistant and easy to care for, made for daily routines.",
+    "es": "Este baño se construye en torno al tono neutro y sereno de Arena en 60x120. Las piezas de 60x120 estiran el espacio con líneas casi sin cortes. Superficies que ignoran la humedad y conservan su acabado durante años.",
+    "ar": "تتمحور هذه المساحة حول نغمة Arena المحايدة الهادئة بمقاس 60x120. القطع الكبيرة 60x120 تقلّل الفواصل وتمنح سطحًا أكثر اتصالًا. أسطح لا تتأثر بالرطوبة وتحافظ على تشطيبها لسنوات."
+  },
+  "categories": [
+    "Baños"
+  ],
+  "usedTiles": [
+    {
+      "brand": "Cerámica",
+      "product": "Arena",
+      "size": "60x120"
+    }
+  ]
+}
